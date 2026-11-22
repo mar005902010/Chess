@@ -36,6 +36,8 @@ bool King::isMoved(int t_x, int t_y, const BoardGrid &board) {
     return false;
 }
 
+void King::capture() {}
+
 void King::draw(RenderWindow& window) {
     window.draw(sprite);
 }

@@ -7,6 +7,7 @@ class King: public Piece {
 public:
     King(PieceColor color, int x, int y);
     bool isMoved(int t_x, int t_y, const BoardGrid& board) override;
+    void capture() override;
     void draw(RenderWindow& window);
     bool movement(RenderWindow& window, const BoardGrid& board, const Board& layout);
 

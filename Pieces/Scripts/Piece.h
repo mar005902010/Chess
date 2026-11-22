@@ -34,7 +34,7 @@ class Piece {
         bool isCaptured() const;
 
         void setPosition(int x, int y);
-        void capture();
+        virtual void capture();
         void setCaptured(bool value);
 };
 
