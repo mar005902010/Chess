@@ -71,7 +71,7 @@ GameState check_and_Mate_Verification(const BoardGrid& boardGrid,PieceColor side
     const chess::Board position(fen);
     const auto reason = position.isGameOver().first;
 
-    if (reason==chess::GameResultReason::STALEMATE) return GameState::STALEMATE
+    if (reason==chess::GameResultReason::STALEMATE) return GameState::STALEMATE;
     if (reason==chess::GameResultReason::CHECKMATE) return GameState::CHECKMATE;
     return position.inCheck() ? GameState::CHECK : GameState::SAFE;
 }
