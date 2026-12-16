@@ -166,6 +166,7 @@ int main() {
     };
 
     bool gameOver = false;
+    bool check = false;
     bool whiteToMove = true;
     while (window.isOpen()) {
 
@@ -213,6 +214,7 @@ int main() {
                     whiteToMove ? PieceColor::WHITE : PieceColor::BLACK
                 );
                 gameOver = state_of_game == GameState::CHECKMATE || state_of_game == GameState::STALEMATE;
+                check = state_of_game == GameState::CHECK;
             }
         }
 

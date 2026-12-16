@@ -60,7 +60,6 @@ void Pawn::draw(RenderWindow &window) {
 }
 
 bool Pawn::movement(RenderWindow &window, const BoardGrid& board, const Board& layout) {
-
     const Vector2f mousePos = window.mapPixelToCoords(Mouse::getPosition(window));
 
     const bool leftPressed = Mouse::isButtonPressed(Mouse::Button::Left);
@@ -119,5 +118,4 @@ bool Pawn::movement(RenderWindow &window, const BoardGrid& board, const Board& l
         }
     }
     moved = leftPressed;
-
 }
