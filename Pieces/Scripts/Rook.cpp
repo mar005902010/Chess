@@ -97,6 +97,7 @@ bool Rook::movement(RenderWindow &window, const BoardGrid &board, const Board &l
             float snappedX = boardLeft + round((releasePos.x - boardLeft)/squareSize)*squareSize;
             float snappedY = boardTop + round((releasePos.y - boardTop)/squareSize)*squareSize;
 
+
             int boardx = static_cast<int>((snappedX - boardLeft)/squareSize);
             int boardy = static_cast<int>((snappedY - boardTop)/squareSize);
 
