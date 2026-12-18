@@ -35,6 +35,7 @@ class Piece {
 
         void setPosition(int x, int y);
         virtual void capture();
+        bool isLegalMove(int t_x, int t_y, const BoardGrid& board) const;
         void setCaptured(bool value);
 };
 

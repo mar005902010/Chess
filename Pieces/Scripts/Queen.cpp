@@ -101,7 +101,7 @@ bool Queen::movement(RenderWindow &window, const BoardGrid &board, const Board &
             int boardx = static_cast<int>((snappedX - boardLeft)/squareSize);
             int boardy = static_cast<int>((snappedY - boardTop)/squareSize);
 
-            if (isMoved(boardx, boardy, board)) {
+            if (isMoved(boardx, boardy, board) && isLegalMove(boardx, boardy, board)) {
                 auto targetPiece = board[boardy][boardx];
                 if (targetPiece !=nullptr && targetPiece->getColor() != color) {
                     targetPiece->capture();
