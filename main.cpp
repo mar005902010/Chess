@@ -1,4 +1,4 @@
-#include <mach/mach_traps.h>
+
 #include <SFML/Window.hpp>
 #include <SFML/Graphics.hpp>
 #include "Board.h"
