@@ -78,6 +78,9 @@ GameState check_and_Mate_Verification(const BoardGrid& boardGrid,PieceColor side
 int main() {
     RenderWindow window(VideoMode({1280,720}), "chess");
     window.setFramerateLimit(60);
+    RenderWindow loseWindow;
+    Font font("/Users/marius/CLionProjects/Chess/Pieces/Adjust Smile DEMO VERSION.ttf");
+    Text lose_text(font, "Someone loses");
     Board board;
     //Black Pieces
     auto king = make_shared<King>(PieceColor::BLACK, 4, 0);
@@ -215,6 +218,14 @@ int main() {
                 );
                 gameOver = state_of_game == GameState::CHECKMATE || state_of_game == GameState::STALEMATE;
                 check = state_of_game == GameState::CHECK;
+
+                if (state_of_game == GameState::STALEMATE || state_of_game == GameState::CHECKMATE) {
+                    loseWindow.create(VideoMode({1280,720}), "lose");
+                    loseWindow.clear();
+                    loseWindow.draw(lose_text);
+                    loseWindow.display();
+
+                }
             }
         }
 
